@@ -1,0 +1,31 @@
+#!/bin/bash
+
+# # Step 1: Create a directory and subdirectory
+# mkdir -p MainDir/SubDir
+# echo "Directory and subdirectory created."
+
+# # Step 2: Create a .txt file using cat command
+# echo "Enter content for the file (press Ctrl+D to save):"
+# cat > MainDir/SubDir/sample.txt
+# echo "Text file created at MainDir/SubDir/sample.txt"
+
+# # Step 3: Make a copy of it, rename it
+# cp MainDir/SubDir/sample.txt MainDir/SubDir/sample_copy.txt
+# echo "Copy created as sample_copy.txt"
+
+# # Step 4: Set permissions - read/write/execute for owner, read-only for group and others
+# chmod 744 MainDir/SubDir/sample.txt
+# chmod 744 MainDir/SubDir/sample_copy.txt
+# echo "Permissions set (744): rwx for owner, r-- for group/others"
+
+# # Step 5: List all files in the directory with permissions
+# echo -e "\nFile listing with permissions:"
+# ls -l MainDir/SubDir
+i=1
+
+for i in {1..10}
+do
+echo "Division=
+$(echo "scale=2; $i / 2" | bc)"
+done
+
